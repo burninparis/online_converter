@@ -35,7 +35,7 @@ body {
     flex-direction: column-reverse;
 }
 footer {
-    color: #94a3b8;              /* Приглушенный серо-голубой текст */
+    color: #94a3b8;             
     font-size: 14px;
     text-align: center;
     letter-spacing: 0.3px;
