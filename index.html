@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bossboss">
+    <form id="userInput">
+        <div class="boss">
+            <div class="fromInput">
+                <input id="idInput" type="text" inputmode="decimal" placeholder="100">
+                    <select id="currensySelect">
+                    <option value="USD" selected>USD</option>
+                    <option value="RUB">RUB</option>
+                    <option value="EUR">EUR</option>
+                </select>
+            </div>
+            
+            <div class="toOutput">
+                <select id="currensySelect2">
+                    <option value="USD">USD</option>
+                    <option value="RUB" selected>RUB</option>
+                    <option value="EUR">EUR</option>
+                </select>
+                <input id="idOutput" type="number" readonly>
+            </div>
+        </div>
+
+    </form>
+
+    <footer>
+        &copy; 2026 burninparis. Курсы валют ЦБ РФ.
+    </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
